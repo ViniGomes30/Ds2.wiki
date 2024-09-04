@@ -1,10 +1,19 @@
-Welcome to the Ds2 wiki!
+Ds2 Project!
 
+***
 
 Integrantes:
 
-Alan Ribeiro 
+* Alan Ribeiro - Ra:
 
-Lucas Dias
+* Lucas Dias - Ra:
 
-Vinicius Gomes
+* Vinicius Gomes - Ra: 10425609
+
+***
+
+Disciplina: Desenvolvimento de Sistemas II
+
+***
+
+Professor: Gustavo Scalabrini Sampaio 
