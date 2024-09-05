@@ -6,7 +6,7 @@ Integrantes:
 
 * Alan Ribeiro - Ra: 10428496
 
-* Lucas Dias - Ra:
+* Lucas Dias - Ra: 10221851
 
 * Vinicius Gomes - Ra: 10425609
 
