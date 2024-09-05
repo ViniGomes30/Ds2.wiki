@@ -1,6 +1,8 @@
 **TG1 - Cenário de negócio, concepção do sistema e modelo de caso de uso**
 
 **Integrantes: Alan, Lucas e Vinicius**
+
+# **Software para auxilio no descarte de lixo eletrônico**
 ***
 
 **1. O problema ou oportunidade percebida**
