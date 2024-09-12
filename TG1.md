@@ -64,7 +64,4 @@ Fluxo Alternativo
 
 **Diagrama de caso de uso UML:**
 
-![Imagem do WhatsApp de 2024-09-04 à(s) 21 40 26_3384ef8c](https://github.com/user-attachments/assets/9b0148c6-8601-4183-807e-d452d6d5c31b)
-
-
-
+![Imagem do WhatsApp de 2024-09-11 à(s) 23 27 20_c4c097d5](https://github.com/user-attachments/assets/40bcc518-906e-48f0-8ce6-825ff3531771)
