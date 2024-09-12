@@ -30,6 +30,7 @@
 * Visualizar mapa de retirada
 * Realizar descarte
 > Dentro da opção de Realizar descarte
+
 1.Escolher fazer descarte
 
 2.Escolher tipo de lixo
