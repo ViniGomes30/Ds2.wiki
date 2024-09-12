@@ -28,6 +28,7 @@
 * Realizar login no aplicativo
 * Verificar saldo de pontos
 * Visualizar mapa de retirada
+* Verificar comprovante
 * Realizar descarte
 > Dentro da opção de Realizar descarte
 
@@ -37,7 +38,6 @@
 
 3.Escolher tipo de coleta
 
-* Verificar comprovante
 
 **Casos de uso de forma resumida:**
 
