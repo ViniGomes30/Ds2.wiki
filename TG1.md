@@ -29,6 +29,7 @@
 * Verificar saldo de pontos
 * Visualizar mapa de retirada
 * Realizar descarte
+
 1.Escolher fazer descarte
 2. Escolher tipo de lixo
 3. Escolher tipo de coleta
