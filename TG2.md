@@ -8,7 +8,7 @@
 
 ![image](https://github.com/user-attachments/assets/804f46c0-57aa-4946-966f-d6ed64cf6b48)
 
-Este modelo de domínio foi feito com base no Caso de uso crítico/mais importante do sistema de forma completa
+* Este modelo de domínio foi feito com base no Caso de uso crítico/mais importante do sistema de forma completa
 
 # **Wireframe de baixa fidelidade:**
 ***
