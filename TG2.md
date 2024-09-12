@@ -1,6 +1,6 @@
-TG2 - Modelagem de negócio e prototipação
+**TG2 - Modelagem de negócio e prototipação**
 
-Integrantes: Alan, Lucas e Vinicius
+**Integrantes: Alan, Lucas e Vinicius**
 
 
 # **Modelo de Domínio**
