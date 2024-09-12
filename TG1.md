@@ -28,9 +28,6 @@
 * Realizar login no aplicativo
 * Verificar saldo de pontos
 * Visualizar mapa de retirada
-* Escolher fazer descarte
-* Escolher tipo de lixo
-* Escolher tipo de coleta
 * Realizar descarte
 * Verificar comprovante
 
