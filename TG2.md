@@ -10,7 +10,8 @@
 
 Este modelo de domínio foi feito com base no Caso de uso crítico/mais importante do sistema de forma completa
 
-**Wireframe de baixa fidelidade:**
+# **Wireframe de baixa fidelidade:**
+***
 
 ![image](https://github.com/user-attachments/assets/24a4f24c-12f3-4f73-a417-f562989b558e)
 
